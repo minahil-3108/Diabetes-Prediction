@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --mint:    #34d399;
+  --violet:  #a78bfa;
+  --rose:    #f9a8d4;
+  --cream:   #fdf6f0;
+  --white:   #ffffff;
+  --soft-bg: #f8f4ff;
+  --text:    #1e1b2e;
+  --muted:   #6b7280;
+  --card:    #ffffff;
+  --border:  #ede9fe;
+}
+
+* { font-family: 'Nunito', sans-serif; box-sizing: border-box; }
+
+body {
+  background: var(--soft-bg);
+  color: var(--text);
+  margin: 0;
+}
+
+h1, h2, h3 { font-family: 'Cormorant Garamond', serif; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f0ebff; }
+::-webkit-scrollbar-thumb { background: var(--violet); border-radius: 10px; }
+
+.btn-primary {
+  background: linear-gradient(135deg, #a78bfa, #34d399);
+  color: white;
+  font-weight: 700;
+  padding: 12px 32px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(167,139,250,0.35);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(167,139,250,0.45);
+}
+
+.card-soft {
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #ede9fe;
+  box-shadow: 0 4px 24px rgba(167,139,250,0.08);
+}
